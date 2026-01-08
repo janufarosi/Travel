@@ -62,8 +62,8 @@ body {
 .head22 a{
     color: black;
     text-decoration: none;
-    margin: 20px;
-    font-size: 24px;
+    margin: 15px;
+    font-size: 22px;
     position: relative;
 }
 .head22 a::before{
@@ -1512,7 +1512,7 @@ footer {
     align-items: end;
     gap: 400px;
     text-align: center;
-    font-size: 18px;
+    font-size: 15px;
 }
 .footlast{
     font-size: 18px;
@@ -1522,3 +1522,4 @@ footer {
    border-radius: 20px;
 
 }
+
